@@ -1,3 +1,17 @@
 data/
 data/
 .venv/
+mm
+a.out
+*.o
+build/
+build-*/
+.vscode/
+.ipynb_checkpoints/
+mm
+a.out
+*.o
+build/
+build-*/
+.vscode/
+.ipynb_checkpoints/
